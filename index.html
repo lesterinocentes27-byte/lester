@@ -1,0 +1,1750 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LESTER T. INOCENTES | IT DIGITAL PORTFOLIO &amp; CAREER ROADMAP</title>
+  <meta name="description" content="My Journey Toward Becoming a Cybersecurity Specialist — IT Digital Portfolio &amp; Career Roadmap of Lester T. Inocentes, BSIT Student at PUP Open University." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Palette: Charcoal Obsidian, Dark Espresso Slate, Refined Crimson & Champagne Gold -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            canvas: '#120E10',
+            surface: '#1C1518',
+            surfaceHover: '#261C20',
+            royal: '#E11D48',
+            royalHover: '#BE123C',
+            cyanAccent: '#FBBF24',
+            cyanLight: '#FB7185',
+            ink: '#FAF7F5',
+            slateText: '#A8A29E',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Palette & Subtle Crimson Telemetry Grid */
+    body {
+      background-color: #120E10;
+      color: #FAF7F5;
+    }
+
+    .bg-telemetry-grid {
+      background-size: 42px 42px;
+      background-image:
+        linear-gradient(to right, rgba(244, 63, 94, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(244, 63, 94, 0.05) 1px, transparent 1px);
+    }
+
+    .panel-border {
+      border: 1px solid rgba(244, 63, 94, 0.22);
+    }
+
+    .panel-border:hover {
+      border-color: rgba(251, 191, 36, 0.5);
+    }
+
+    /* Smooth Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #120E10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(225, 29, 72, 0.45);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(251, 191, 36, 0.75);
+    }
+
+    /* Print / Rubric Export Formatting */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #120E10 !important;
+      }
+      header, .no-print, #toast, #project-modal, #contact-modal {
+        display: none !important;
+      }
+      .bg-surface, .bg-canvas, .bg-surfaceHover {
+        background: #ffffff !important;
+        color: #120E10 !important;
+        border: 1px solid #d6d3d1 !important;
+        box-shadow: none !important;
+      }
+      .text-ink, .text-white {
+        color: #120E10 !important;
+      }
+      .text-slateText {
+        color: #44403c !important;
+      }
+      .text-royal, .text-cyanAccent, .text-cyanLight {
+        color: #be123c !important;
+      }
+      section {
+        padding-top: 1.25rem !important;
+        padding-bottom: 1.25rem !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-royal/30 selection:text-ink">
+
+  <!-- Non-blocking Toast Banner -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-surface panel-border shadow-2xl shadow-black/75">
+      <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-cyanAccent/15 text-cyanLight">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </span>
+      <div>
+        <p id="toast-title" class="text-sm font-semibold text-ink">Copied</p>
+        <p id="toast-message" class="text-xs text-slateText">Copied to clipboard.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY GLASSMORPHISM PRIMARY NAVIGATION -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-canvas/85 border-b border-cyanLight/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-18">
+        <!-- Brand Monogram + Telemetry Status -->
+        <a href="#portfolio" class="flex items-center gap-3 group">
+          <div class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-royal to-cyanAccent text-canvas font-mono font-bold text-xs sm:text-sm tracking-wider shadow-md shadow-royal/25 group-hover:scale-[1.02] transition-transform">
+            LTI // SEC-PORTFOLIO
+          </div>
+          <span class="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface panel-border text-[11px] font-mono text-cyanLight">
+            <span class="w-1.5 h-1.5 rounded-full bg-cyanAccent animate-pulse"></span>
+            PUP OPEN UNIVERSITY • BSIT
+          </span>
+        </a>
+
+        <!-- Four Primary Navigation Links -->
+        <nav class="hidden md:flex items-center gap-6 text-xs lg:text-sm font-mono font-semibold tracking-wide text-slateText">
+          <a href="#portfolio" onclick="smoothNavigate(event, '#portfolio')" class="hover:text-cyanLight transition-colors">DIGITAL PORTFOLIO</a>
+          <a href="#skills-projects" onclick="smoothNavigate(event, '#skills-projects')" class="hover:text-cyanLight transition-colors">SKILLS &amp; PROJECTS</a>
+          <a href="#career-envision" onclick="smoothNavigate(event, '#career-envision')" class="hover:text-cyanLight transition-colors">CAREER ENVISION</a>
+          <a href="#roadmap" onclick="smoothNavigate(event, '#roadmap')" class="hover:text-cyanLight transition-colors">ROADMAP</a>
+        </nav>
+
+        <!-- Right Modal Action + Mobile Drawer Button -->
+        <div class="flex items-center gap-2.5">
+          <button type="button" onclick="openContactModal()" class="px-4 py-2 rounded-full bg-royal hover:bg-royalHover text-ink font-semibold text-xs sm:text-sm shadow-lg shadow-royal/25 transition-all hover:-translate-y-0.5">
+            Contact / Credentials
+          </button>
+
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden p-2 rounded-xl bg-surface panel-border text-ink hover:text-cyanLight transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-cyanLight/15 space-y-1">
+        <a href="#portfolio" onclick="smoothNavigate(event, '#portfolio', true)" class="block px-3 py-2 rounded-xl text-xs font-mono font-semibold text-slateText hover:bg-surface hover:text-cyanLight">01. DIGITAL PORTFOLIO</a>
+        <a href="#skills-projects" onclick="smoothNavigate(event, '#skills-projects', true)" class="block px-3 py-2 rounded-xl text-xs font-mono font-semibold text-slateText hover:bg-surface hover:text-cyanLight">02. SKILLS &amp; PROJECTS</a>
+        <a href="#career-envision" onclick="smoothNavigate(event, '#career-envision', true)" class="block px-3 py-2 rounded-xl text-xs font-mono font-semibold text-slateText hover:bg-surface hover:text-cyanLight">03. CAREER ENVISION</a>
+        <a href="#roadmap" onclick="smoothNavigate(event, '#roadmap', true)" class="block px-3 py-2 rounded-xl text-xs font-mono font-semibold text-slateText hover:bg-surface hover:text-cyanLight">04. ROADMAP</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 1: DIGITAL PORTFOLIO (#portfolio)                             -->
+  <!-- ===================================================================== -->
+  <section id="portfolio" class="relative overflow-hidden bg-telemetry-grid pt-14 pb-20 sm:pt-20 sm:pb-24 border-b border-cyanLight/15">
+    <!-- Subtle Ambient Glows -->
+    <div class="pointer-events-none absolute -top-28 -left-24 w-96 h-96 rounded-full bg-royal/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute top-32 -right-24 w-96 h-96 rounded-full bg-cyanAccent/10 blur-3xl"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- HERO HEADER -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-14 border-b border-cyanLight/15">
+        <!-- Left Column (7 cols): Title, Subtitle, Objective & Contact Bar -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface panel-border text-cyanLight text-xs font-mono font-semibold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-cyanAccent"></span>
+            BSIT STUDENT • PUP OPEN UNIVERSITY • CYBERSECURITY TRACK
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-ink leading-[1.1]">
+            LESTER T. <span class="text-transparent bg-clip-text bg-gradient-to-r from-royal via-cyanLight to-cyanAccent">INOCENTES</span>
+          </h1>
+
+          <p class="font-mono text-sm sm:text-base font-semibold text-cyanLight tracking-wide">
+            IT DIGITAL PORTFOLIO &amp; CAREER ROADMAP
+            <span class="block font-sans text-base sm:text-lg font-medium text-ink/90 mt-1">
+              My Journey Toward Becoming a Cybersecurity Specialist.
+            </span>
+          </p>
+
+          <p class="text-sm sm:text-base text-slateText leading-relaxed max-w-2xl">
+            Bachelor of Science in Information Technology student at the <strong class="text-ink font-medium">Polytechnic University of the Philippines (PUP Open University, 2022–2026)</strong> with a vocational foundation in <strong class="text-ink font-medium">Electronics Technology</strong> and <strong class="text-ink font-medium">9+ years of professional experience</strong> in administrative and accounting support, documentation, financial record management, and customer service. Dedicated to transitioning into an entry-level <strong class="text-cyanLight font-medium">Security Operations Center (SOC) Analyst / IT Cybersecurity</strong> role where proven accuracy, confidentiality, and structured record-keeping strengthen enterprise defense.
+          </p>
+
+          <!-- Primary CTA Row -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#roadmap" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-royal to-cyanAccent hover:opacity-95 text-canvas font-bold text-sm shadow-lg shadow-royal/25 transition-all hover:-translate-y-0.5 flex items-center gap-2">
+              <span>Explore Career Roadmap</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <a href="#skills-projects" class="px-6 py-3.5 rounded-xl bg-surface hover:bg-surfaceHover text-ink font-semibold text-sm panel-border transition-all hover:-translate-y-0.5">
+              Skills &amp; Projects
+            </a>
+          </div>
+
+          <!-- Contact & Profile Links Bar -->
+          <div class="pt-3 flex flex-wrap items-center gap-2 text-xs font-mono">
+            <span class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface panel-border text-slateText">
+              <svg class="w-3.5 h-3.5 text-cyanAccent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>Mandaluyong City, Philippines</span>
+            </span>
+
+            <button onclick="copyText('0961 405 0904', 'Phone Number')" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface hover:bg-surfaceHover panel-border text-slateText hover:text-ink transition-colors" title="Click to copy phone number">
+              <svg class="w-3.5 h-3.5 text-royal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <span>0961 405 0904</span>
+            </button>
+
+            <button onclick="copyText('lesterinocentes27@gmail.com', 'Email Address')" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface hover:bg-surfaceHover panel-border text-slateText hover:text-ink transition-colors" title="Click to copy email">
+              <svg class="w-3.5 h-3.5 text-cyanAccent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <span>lesterinocentes27@gmail.com</span>
+            </button>
+
+            <a href="https://www.linkedin.com/in/lester-inocentes-15a678248/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-surface hover:bg-surfaceHover panel-border text-cyanLight hover:text-ink transition-colors">
+              <span>LinkedIn ↗</span>
+            </a>
+
+            <a href="https://github.com/lesterinocentes27-byte" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-surface hover:bg-surfaceHover panel-border text-cyanLight hover:text-ink transition-colors">
+              <span>GitHub ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column (5 cols): GitHub Pages Ready Framed Cyber-Profile Emblem -->
+        <div class="lg:col-span-5">
+          <div class="relative mx-auto max-w-sm">
+            <!-- Outer Emerald/Amber Telemetry Aura -->
+            <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-royal/30 via-cyanAccent/20 to-transparent blur-lg"></div>
+
+            <div class="relative rounded-3xl bg-surface panel-border p-5 shadow-2xl">
+              <!-- Framed Vector Cyber-Emblem (100% self-contained, zero broken image URLs on GitHub Pages) -->
+              <div class="relative rounded-2xl bg-gradient-to-b from-[#261C20] to-[#120E10] border border-cyanLight/25 p-6 flex flex-col items-center text-center overflow-hidden">
+                <!-- Decorative HUD Corner Brackets -->
+                <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-cyanAccent/70"></div>
+                <div class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-cyanAccent/70"></div>
+                <div class="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-royal/70"></div>
+                <div class="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-royal/70"></div>
+
+                <!-- Top Telemetry Pill -->
+                <span class="px-3 py-1 rounded-full bg-canvas/90 border border-cyanAccent/35 text-[11px] font-mono text-cyanAccent mb-5">
+                  ID // LTI-2026-CYBER
+                </span>
+
+                <!-- Circular Profile Headshot with Fallback -->
+                <div class="relative w-32 h-32 rounded-full p-1 bg-gradient-to-tr from-royal via-cyanLight to-cyanAccent shadow-xl shadow-royal/25 mb-4">
+                  <div class="relative w-full h-full rounded-full overflow-hidden bg-canvas border border-cyanLight/25 flex items-center justify-center">
+                    <img
+                      src="Professional Smiling Headshot with Braces_2.png"
+                      alt="Lester Tupan Inocentes smiling headshot"
+                      onerror="this.classList.add('hidden'); document.getElementById('profile-initials-fallback').classList.remove('hidden');"
+                      class="w-full h-full object-cover object-top"
+                    />
+                    <div id="profile-initials-fallback" class="hidden flex-col items-center justify-center text-center">
+                      <span class="font-display text-3xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-ink to-cyanLight">
+                        LTI
+                      </span>
+                      <span class="text-[10px] font-mono text-cyanAccent uppercase tracking-widest mt-0.5">
+                        SEC-TRACK
+                      </span>
+                    </div>
+                  </div>
+                  <!-- Verified Shield Mini-Badge -->
+                  <div class="absolute -bottom-1 -right-1 w-9 h-9 rounded-full bg-surface border border-cyanAccent text-cyanAccent flex items-center justify-center shadow-lg" title="Cisco NetAcad Verified">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                  </div>
+                </div>
+
+                <h2 class="font-display text-lg font-bold text-ink">Lester Tupan Inocentes</h2>
+                <p class="text-xs font-mono text-cyanLight mt-1">BSIT • PUP Open University (2022–2026)</p>
+                <p class="text-xs text-slateText mt-2 leading-relaxed">
+                  Target Specialization: <span class="text-ink font-medium">Cybersecurity Specialist / SOC Analyst</span>
+                </p>
+
+                <!-- Mini Telemetry Stats Strip -->
+                <div class="grid grid-cols-3 gap-2 w-full mt-5 pt-4 border-t border-cyanLight/20 text-center">
+                  <div class="p-2 rounded-xl bg-canvas/85">
+                    <p class="font-mono text-sm font-bold text-cyanLight">9+ Yrs</p>
+                    <p class="text-[10px] font-mono text-slateText uppercase">Operations</p>
+                  </div>
+                  <div class="p-2 rounded-xl bg-canvas/85">
+                    <p class="font-mono text-sm font-bold text-cyanAccent">BSIT</p>
+                    <p class="text-[10px] font-mono text-slateText uppercase">PUP '26</p>
+                  </div>
+                  <div class="p-2 rounded-xl bg-canvas/85">
+                    <p class="font-mono text-sm font-bold text-cyanLight">Cisco</p>
+                    <p class="text-[10px] font-mono text-slateText uppercase">Certified</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Credential Highlight -->
+              <div class="mt-4 p-3.5 rounded-2xl bg-canvas/90 border border-cyanLight/25 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-royal/20 text-cyanLight flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-xs font-semibold text-ink truncate">Introduction to Cybersecurity — Cisco NetAcad</p>
+                  <p class="text-[11px] font-mono text-slateText">Completed November 4, 2026</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO DETAILS: EDUCATION, WORK EXPERIENCE, STRENGTHS & AFFILIATIONS -->
+      <div class="pt-14 space-y-10">
+        <!-- Row 1: Educational Background + Professional Strengths & Community Affiliations -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Educational Background Card (7 cols) -->
+          <div class="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-surface panel-border space-y-5">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <span class="text-[11px] font-mono uppercase tracking-wider text-cyanAccent font-semibold">Academic Credentials</span>
+                <h3 class="font-display text-xl sm:text-2xl font-bold text-ink mt-0.5">Educational Background</h3>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-royal/15 text-cyanLight flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <!-- Edu 1 -->
+              <div class="p-4 rounded-xl bg-canvas/85 border border-cyanLight/25">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-royal/20 text-cyanLight font-mono text-xs font-semibold">2022 – 2026 (Current)</span>
+                  <span class="text-xs font-mono text-cyanAccent">Higher Education</span>
+                </div>
+                <h4 class="font-display text-base sm:text-lg font-bold text-ink mt-2">Bachelor of Science in Information Technology (BSIT)</h4>
+                <p class="text-xs sm:text-sm text-slateText mt-0.5">Polytechnic University of the Philippines (PUP Open University)</p>
+                <p class="text-xs text-slateText/90 mt-2 leading-relaxed">
+                  Building core foundations in C programming, networking fundamentals (Cisco Packet Tracer), computer systems, operating systems, database concepts, and introductory cybersecurity.
+                </p>
+              </div>
+
+              <!-- Edu 2 -->
+              <div class="p-4 rounded-xl bg-canvas/85 border border-cyanLight/20">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-surfaceHover text-slateText font-mono text-xs font-semibold">2013 – 2015</span>
+                  <span class="text-xs font-mono text-slateText">Technical-Vocational</span>
+                </div>
+                <h4 class="font-display text-base font-bold text-ink mt-2">Electronics Technology (Vocational Course)</h4>
+                <p class="text-xs sm:text-sm text-slateText mt-0.5">Laura Vicuña Technology Center</p>
+                <p class="text-xs text-slateText/90 mt-1.5 leading-relaxed">
+                  Gained practical hardware literacy, circuit diagnostics, and systematic troubleshooting discipline.
+                </p>
+              </div>
+
+              <!-- Edu 3 -->
+              <div class="p-4 rounded-xl bg-canvas/85 border border-cyanLight/20">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-surfaceHover text-slateText font-mono text-xs font-semibold">2009 – 2013</span>
+                  <span class="text-xs font-mono text-slateText">Secondary Education</span>
+                </div>
+                <h4 class="font-display text-base font-bold text-ink mt-2">Secondary Education</h4>
+                <p class="text-xs sm:text-sm text-slateText mt-0.5">Mandaluyong High School, Mandaluyong City</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional Strengths & Community Affiliations Card (5 cols) -->
+          <div class="lg:col-span-5 p-6 sm:p-8 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div>
+                <span class="text-[11px] font-mono uppercase tracking-wider text-cyanAccent font-semibold">Transferable Discipline</span>
+                <h3 class="font-display text-xl sm:text-2xl font-bold text-ink mt-0.5">Relevant Professional Strengths</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                Developed across nine years of handling confidential financial, tax, and legal records—directly supporting SOC audit trails and incident reporting:
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-xl bg-canvas border border-cyanLight/30 text-xs font-mono text-cyanLight">Documentation</span>
+                <span class="px-3 py-1.5 rounded-xl bg-canvas border border-cyanLight/30 text-xs font-mono text-cyanLight">Financial Record Management</span>
+                <span class="px-3 py-1.5 rounded-xl bg-canvas border border-cyanAccent/40 text-xs font-mono text-cyanAccent">Confidentiality</span>
+                <span class="px-3 py-1.5 rounded-xl bg-canvas border border-cyanAccent/40 text-xs font-mono text-cyanAccent">Attention to Detail &amp; Accuracy</span>
+                <span class="px-3 py-1.5 rounded-xl bg-canvas border border-cyanLight/20 text-xs font-mono text-slateText">Organization &amp; Time Management</span>
+                <span class="px-3 py-1.5 rounded-xl bg-canvas border border-cyanLight/20 text-xs font-mono text-slateText">Problem-Solving</span>
+                <span class="px-3 py-1.5 rounded-xl bg-canvas border border-cyanLight/20 text-xs font-mono text-slateText">Communication &amp; Teamwork</span>
+                <span class="px-3 py-1.5 rounded-xl bg-canvas border border-cyanLight/20 text-xs font-mono text-slateText">Working Under Pressure</span>
+              </div>
+            </div>
+
+            <!-- Community Affiliations -->
+            <div class="pt-5 border-t border-cyanLight/20 space-y-3">
+              <p class="text-xs font-mono uppercase tracking-wider text-cyanAccent font-semibold">
+                Community Affiliations — Don Bosco Youth Center (St. Dominic Savio Parish)
+              </p>
+              <ul class="space-y-2 text-xs text-slateText">
+                <li class="flex items-center justify-between p-2.5 rounded-xl bg-canvas/80 border border-cyanLight/20">
+                  <span class="text-ink font-medium">Savio Friends Club</span>
+                  <span class="font-mono text-cyanAccent">2018 – Present</span>
+                </li>
+                <li class="flex items-center justify-between p-2.5 rounded-xl bg-canvas/80 border border-cyanLight/20">
+                  <span class="text-ink font-medium">Rondalla Club</span>
+                  <span class="font-mono text-slateText">2010 – 2018</span>
+                </li>
+                <li class="flex items-center justify-between p-2.5 rounded-xl bg-canvas/80 border border-cyanLight/20">
+                  <span class="text-ink font-medium">Knights of the Altar</span>
+                  <span class="font-mono text-slateText">2007 – 2010</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Professional Work Experience & Verified Awards Card -->
+        <div class="p-6 sm:p-8 rounded-2xl bg-surface panel-border space-y-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-wider text-cyanAccent font-semibold">Professional Track Record (2015 – Present)</span>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-ink mt-0.5">Accounting, Administrative &amp; Operations Experience</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-full bg-cyanAccent/15 border border-cyanAccent/35 text-[11px] font-mono text-cyanAccent">
+                ★ Top 1 Overall Performer (Oct 2019)
+              </span>
+              <span class="px-3 py-1 rounded-full bg-royal/15 border border-royal/35 text-[11px] font-mono text-cyanLight">
+                ★ Best Quality Assurance (Feb &amp; Mar 2018)
+              </span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Role 1 -->
+            <div class="p-5 rounded-2xl bg-canvas/90 border border-cyanLight/25 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-cyanAccent font-semibold">2025 – Present</span>
+                <span class="text-slateText">Makati City</span>
+              </div>
+              <h4 class="font-display text-base font-bold text-ink">Administrative / Accounting Support</h4>
+              <p class="text-xs font-medium text-cyanLight">Consolacion De Jesus &amp; Associates</p>
+              <ul class="text-xs text-slateText space-y-1.5 pt-1 leading-relaxed">
+                <li>• Assist with preparation of client tax-filing documents and encode client expenses.</li>
+                <li>• Organize and maintain confidential company and client records.</li>
+                <li>• Handle petty cash records, liquidation reports, and office coordination.</li>
+              </ul>
+            </div>
+
+            <!-- Role 2 -->
+            <div class="p-5 rounded-2xl bg-canvas/90 border border-cyanLight/20 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-cyanLight font-semibold">2022 – 2025</span>
+                <span class="text-slateText">Manila City</span>
+              </div>
+              <h4 class="font-display text-base font-bold text-ink">Admin Officer</h4>
+              <p class="text-xs font-medium text-cyanLight">Optimum Offshoring Incorporated</p>
+              <ul class="text-xs text-slateText space-y-1.5 pt-1 leading-relaxed">
+                <li>• Prepared administrative documentation and safeguarded confidential employee files.</li>
+                <li>• Processed petty cash and liquidation reports and maintained supply inventories.</li>
+                <li>• Provided multi-departmental operational support and flight coordination.</li>
+              </ul>
+            </div>
+
+            <!-- Role 3 -->
+            <div class="p-5 rounded-2xl bg-canvas/90 border border-cyanLight/20 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-cyanLight font-semibold">2021 – 2022</span>
+                <span class="text-slateText">Makati City</span>
+              </div>
+              <h4 class="font-display text-base font-bold text-ink">Admin Staff / Liaison Officer</h4>
+              <p class="text-xs font-medium text-cyanLight">Gammad Law Office</p>
+              <ul class="text-xs text-slateText space-y-1.5 pt-1 leading-relaxed">
+                <li>• Assisted with preparation of notarial documents and legal/accounting archiving.</li>
+                <li>• Submitted statutory filings to government agencies (BIR, SSS, PhilHealth).</li>
+                <li>• Recorded and liquidated office and client expenses with strict accuracy.</li>
+              </ul>
+            </div>
+
+            <!-- Role 4 -->
+            <div class="p-5 rounded-2xl bg-canvas/90 border border-cyanLight/20 space-y-2.5 md:col-span-1 lg:col-span-2">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-slateText font-semibold">2017 – 2021</span>
+                <span class="text-slateText">Mandaluyong City</span>
+              </div>
+              <h4 class="font-display text-base font-bold text-ink">Collection Specialist / Customer Service Representative</h4>
+              <p class="text-xs font-medium text-cyanLight">Admerex Solutions Incorporated</p>
+              <p class="text-xs text-slateText leading-relaxed">
+                Handled incoming customer inquiries, coordinated overdue balance resolutions, documented daily call logs accurately, and earned <strong class="text-ink">Top 1 Overall Performer (Oct 2019)</strong>, <strong class="text-ink">Top 2 Performer (Feb &amp; Mar 2018)</strong>, and <strong class="text-ink">Best Quality Assurance (Feb &amp; Mar 2018)</strong>.
+              </p>
+            </div>
+
+            <!-- Role 5 -->
+            <div class="p-5 rounded-2xl bg-canvas/90 border border-cyanLight/20 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-slateText font-semibold">2015 – 2016</span>
+                <span class="text-slateText">Biñan, Laguna</span>
+              </div>
+              <h4 class="font-display text-base font-bold text-ink">Production Operator</h4>
+              <p class="text-xs font-medium text-cyanLight">Takata Philippines Corporation</p>
+              <p class="text-xs text-slateText leading-relaxed">
+                Assembled raw materials for airbag safety systems while adhering strictly to product safety and quality assurance protocols.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: SKILLS & PROJECTS (#skills-projects)                       -->
+  <!-- ===================================================================== -->
+  <section id="skills-projects" class="py-20 sm:py-24 bg-[#171114] border-b border-cyanLight/20 reveal">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-cyanAccent font-semibold">02 // Competency Matrix &amp; Verified Work</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink mt-1">SKILLS &amp; PROJECTS</h2>
+          <p class="text-sm text-slateText mt-2 max-w-2xl">
+            Clear distinction between proven workplace strengths, active BSIT technical learning, and target cybersecurity specialization competencies.
+          </p>
+        </div>
+
+        <!-- Interactive Competency Tier Filter -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Competency Tier Filter">
+          <button onclick="filterCompetencies('all')" data-comp-btn="all" class="comp-btn px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-royal text-ink shadow-md shadow-royal/25 transition-all">
+            All Tiers (17)
+          </button>
+          <button onclick="filterCompetencies('existing')" data-comp-btn="existing" class="comp-btn px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-surface text-slateText panel-border hover:text-ink transition-all">
+            Existing (6)
+          </button>
+          <button onclick="filterCompetencies('developing')" data-comp-btn="developing" class="comp-btn px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-surface text-slateText panel-border hover:text-ink transition-all">
+            Developing (6)
+          </button>
+          <button onclick="filterCompetencies('future')" data-comp-btn="future" class="comp-btn px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-surface text-slateText panel-border hover:text-ink transition-all">
+            Future Target (5)
+          </button>
+        </div>
+      </div>
+
+      <!-- THREE-TIER COMPETENCY MATRIX -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-16">
+        <!-- TIER 1: EXISTING COMPETENCIES -->
+        <div data-comp-tier="existing" class="comp-card p-6 sm:p-7 rounded-2xl bg-surface panel-border space-y-5">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 font-mono text-[11px] font-semibold">
+                PROVEN • 9+ YEARS
+              </span>
+              <h3 class="font-display text-xl font-bold text-ink mt-2">Existing Competencies</h3>
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-300 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+          </div>
+          <p class="text-xs text-slateText leading-relaxed">
+            Workplace-verified strengths built through accounting, legal liaison, administrative, and quality-assured operations:
+          </p>
+
+          <ul class="space-y-3 text-xs">
+            <li class="p-3 rounded-xl bg-canvas/85 border border-emerald-400/20">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Documentation</span>
+                <span class="font-mono text-emerald-300">Verified</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-emerald-400 rounded-full" style="width: 95%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-emerald-400/20">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Financial Record Management</span>
+                <span class="font-mono text-emerald-300">Verified</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-emerald-400 rounded-full" style="width: 95%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-emerald-400/20">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Attention to Detail</span>
+                <span class="font-mono text-emerald-300">Verified</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-emerald-400 rounded-full" style="width: 96%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-emerald-400/20">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Accuracy</span>
+                <span class="font-mono text-emerald-300">Best QA Award</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-emerald-400 rounded-full" style="width: 96%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-emerald-400/20">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Confidentiality</span>
+                <span class="font-mono text-emerald-300">Verified</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-emerald-400 rounded-full" style="width: 98%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-emerald-400/20">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Organization &amp; Time Management</span>
+                <span class="font-mono text-emerald-300">Verified</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-emerald-400 rounded-full" style="width: 94%"></div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- TIER 2: DEVELOPING TECHNICAL COMPETENCIES -->
+        <div data-comp-tier="developing" class="comp-card p-6 sm:p-7 rounded-2xl bg-surface panel-border space-y-5">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-cyanAccent/15 border border-cyanAccent/30 text-cyanLight font-mono text-[11px] font-semibold">
+                ACTIVE • BSIT &amp; CISCO LABS
+              </span>
+              <h3 class="font-display text-xl font-bold text-ink mt-2">Developing Technical Competencies</h3>
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-cyanAccent/15 text-cyanLight flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+              </svg>
+            </div>
+          </div>
+          <p class="text-xs text-slateText leading-relaxed">
+            Foundational technical competencies currently being strengthened through PUP BSIT coursework and Cisco Networking Academy:
+          </p>
+
+          <ul class="space-y-3 text-xs">
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanLight/25">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>C Programming Fundamentals</span>
+                <span class="font-mono text-cyanLight">In Progress</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-royal rounded-full" style="width: 65%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanLight/25">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Computer Systems</span>
+                <span class="font-mono text-cyanLight">Electronics + BSIT</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-royal rounded-full" style="width: 72%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanLight/25">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Networking (Cisco Packet Tracer)</span>
+                <span class="font-mono text-cyanLight">In Progress</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-royal rounded-full" style="width: 65%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanLight/25">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Operating Systems</span>
+                <span class="font-mono text-cyanLight">Foundational</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-royal rounded-full" style="width: 60%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanLight/25">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Database Fundamentals</span>
+                <span class="font-mono text-cyanLight">Foundational</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-royal rounded-full" style="width: 58%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanLight/25">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Cybersecurity Fundamentals</span>
+                <span class="font-mono text-cyanLight">Cisco Certified</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-royal rounded-full" style="width: 68%"></div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- TIER 3: FUTURE COMPETENCIES -->
+        <div data-comp-tier="future" class="comp-card p-6 sm:p-7 rounded-2xl bg-surface panel-border space-y-5">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-cyanAccent/15 border border-cyanAccent/35 text-cyanAccent font-mono text-[11px] font-semibold">
+                TARGET ROADMAP • SPECIALIZATION
+              </span>
+              <h3 class="font-display text-xl font-bold text-ink mt-2">Future Competencies</h3>
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-cyanAccent/15 text-cyanAccent flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+          </div>
+          <p class="text-xs text-slateText leading-relaxed">
+            Specialized defensive security competencies planned for post-graduation training, SOC onboarding, and industry certifications:
+          </p>
+
+          <ul class="space-y-3 text-xs">
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanAccent/30">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Security Monitoring (SIEM)</span>
+                <span class="font-mono text-cyanAccent">Target Phase 1</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-cyanAccent rounded-full" style="width: 25%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanAccent/30">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Threat Detection</span>
+                <span class="font-mono text-cyanAccent">Target Phase 1–2</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-cyanAccent rounded-full" style="width: 20%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanAccent/30">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Vulnerability Assessment</span>
+                <span class="font-mono text-cyanAccent">Target Phase 1–2</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-cyanAccent rounded-full" style="width: 20%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanAccent/30">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Incident Response</span>
+                <span class="font-mono text-cyanAccent">Target Phase 1–2</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-cyanAccent rounded-full" style="width: 20%"></div>
+              </div>
+            </li>
+            <li class="p-3 rounded-xl bg-canvas/85 border border-cyanAccent/30">
+              <div class="flex justify-between font-semibold text-ink mb-1.5">
+                <span>Network Security</span>
+                <span class="font-mono text-cyanAccent">Target Phase 1–3</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-surfaceHover overflow-hidden">
+                <div class="h-full bg-cyanAccent rounded-full" style="width: 30%"></div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- VERIFIED ACADEMIC & TECHNICAL PROJECTS PORTFOLIO -->
+      <div class="space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-cyanAccent font-semibold">Documented Academic &amp; Technical Work</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-ink mt-1">Academic &amp; Technical Project Portfolio</h3>
+          </div>
+          <p class="text-xs font-mono text-slateText">
+            Strictly verified from CV, Cisco NetAcad record &amp; career application documents
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Project 1: Cisco Introduction to Cybersecurity -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-surface panel-border flex flex-col justify-between transition-all hover:-translate-y-1">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-royal/20 text-cyanLight font-mono text-xs font-semibold">Certification &amp; Coursework</span>
+                <span class="text-xs font-mono text-slateText">Completed Nov 4, 2026</span>
+              </div>
+              <h4 class="font-display text-lg sm:text-xl font-bold text-ink">
+                Introduction to Cybersecurity — Cisco Networking Academy
+              </h4>
+              <p class="text-xs sm:text-sm text-slateText mt-2.5 leading-relaxed">
+                Completed Cisco Networking Academy’s foundational cybersecurity curriculum covering threat actors, malware categories, social engineering defense, data confidentiality/integrity/availability (CIA triad), and organizational security principles.
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-cyanLight/20 flex items-center justify-between">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-canvas text-[11px] font-mono text-cyanLight">CIA Triad</span>
+                <span class="px-2.5 py-1 rounded-md bg-canvas text-[11px] font-mono text-slateText">Threat Landscape</span>
+              </div>
+              <button onclick="openProjectModal('cisco-cyber')" class="text-xs font-mono font-semibold text-cyanAccent hover:text-ink transition-colors">
+                Inspect Details →
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2: Introductory Networking (Cisco Packet Tracer) -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-surface panel-border flex flex-col justify-between transition-all hover:-translate-y-1">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-semibold">Networking Lab</span>
+                <span class="text-xs font-mono text-slateText">Cisco Packet Tracer</span>
+              </div>
+              <h4 class="font-display text-lg sm:text-xl font-bold text-ink">
+                Introductory Network Configuration &amp; Connectivity Labs
+              </h4>
+              <p class="text-xs sm:text-sm text-slateText mt-2.5 leading-relaxed">
+                Completed introductory network topology configuration and verification exercises in Cisco Packet Tracer, practicing static and DHCP-based IPv4 addressing, host connectivity diagnostics, and ICMP ping testing.
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-cyanLight/20 flex items-center justify-between">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-canvas text-[11px] font-mono text-cyanLight">IP Addressing</span>
+                <span class="px-2.5 py-1 rounded-md bg-canvas text-[11px] font-mono text-slateText">DHCP &amp; Ping</span>
+              </div>
+              <button onclick="openProjectModal('packet-tracer')" class="text-xs font-mono font-semibold text-cyanAccent hover:text-ink transition-colors">
+                Inspect Details →
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3: C Programming Exercises -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-surface panel-border flex flex-col justify-between transition-all hover:-translate-y-1">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-royal/20 text-cyanLight font-mono text-xs font-semibold">Programming Practice</span>
+                <span class="text-xs font-mono text-slateText">BSIT Coursework</span>
+              </div>
+              <h4 class="font-display text-lg sm:text-xl font-bold text-ink">
+                Foundational C Programming Exercises
+              </h4>
+              <p class="text-xs sm:text-sm text-slateText mt-2.5 leading-relaxed">
+                Practiced structured programming fundamentals in C through problem-solving exercises implementing variables, standard input/output, conditional statements, iterative loops, number operations, arrays, and modular functions.
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-cyanLight/20 flex items-center justify-between">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-canvas text-[11px] font-mono text-cyanLight">C Language</span>
+                <span class="px-2.5 py-1 rounded-md bg-canvas text-[11px] font-mono text-slateText">Loops &amp; Arrays</span>
+              </div>
+              <button onclick="openProjectModal('c-programming')" class="text-xs font-mono font-semibold text-cyanAccent hover:text-ink transition-colors">
+                Inspect Details →
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 4: SOC Analyst Role Alignment Portfolio -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-surface panel-border flex flex-col justify-between transition-all hover:-translate-y-1">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-semibold">Career Readiness Brief</span>
+                <span class="text-xs font-mono text-slateText">Dec 13, 2026</span>
+              </div>
+              <h4 class="font-display text-lg sm:text-xl font-bold text-ink">
+                SOC Analyst Candidacy — Bon Secours Mercy Health
+              </h4>
+              <p class="text-xs sm:text-sm text-slateText mt-2.5 leading-relaxed">
+                Targeted application for the Security Operation Center (SOC) Analyst position at Bon Secours Mercy Health Global Business Services (Taguig City), bridging confidential financial/legal record protection with BSIT networking and security fundamentals.
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-cyanLight/20 flex items-center justify-between">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-canvas text-[11px] font-mono text-cyanLight">SOC Analyst</span>
+                <span class="px-2.5 py-1 rounded-md bg-canvas text-[11px] font-mono text-slateText">Data Confidentiality</span>
+              </div>
+              <button onclick="openProjectModal('soc-application')" class="text-xs font-mono font-semibold text-cyanAccent hover:text-ink transition-colors">
+                Inspect Details →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: CAREER ENVISION (#career-envision)                         -->
+  <!-- ===================================================================== -->
+  <section id="career-envision" class="py-20 sm:py-24 border-b border-cyanLight/20 reveal">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-cyanAccent font-semibold">03 // Strategic Self-Assessment &amp; Direction</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink mt-1">CAREER ENVISION</h2>
+        </div>
+        <p class="text-sm text-slateText max-w-md">
+          Aligning my academic progression, existing administrative strengths, and skill development areas toward a specialized cybersecurity career.
+        </p>
+      </div>
+
+      <!-- Top Hero Split: Career Vision & Target Career -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+        <!-- Career Vision -->
+        <div class="relative p-7 sm:p-8 rounded-3xl bg-surface panel-border overflow-hidden">
+          <div class="absolute top-0 right-0 w-36 h-36 bg-royal/15 rounded-bl-full pointer-events-none"></div>
+          <span class="inline-block px-3 py-1 rounded-full bg-royal/20 text-cyanLight font-mono text-xs font-semibold mb-4">
+            Pillar 01 • Career Vision
+          </span>
+          <h3 class="font-display text-2xl font-bold text-ink mb-3">
+            Protecting Organizational Information, Systems &amp; Networks
+          </h3>
+          <p class="text-sm sm:text-base text-slateText leading-relaxed">
+            <strong class="text-ink font-semibold">"Become a competent Cybersecurity Specialist who protects organizational information, computer systems, and networks."</strong>
+          </p>
+          <p class="text-xs sm:text-sm text-slateText mt-3 leading-relaxed">
+            Grounded in integrity, continuous learning, and disciplined documentation so organizations can operate securely against evolving cyber threats.
+          </p>
+        </div>
+
+        <!-- Target Career -->
+        <div class="relative p-7 sm:p-8 rounded-3xl bg-surface panel-border overflow-hidden">
+          <div class="absolute top-0 right-0 w-36 h-36 bg-cyanAccent/15 rounded-bl-full pointer-events-none"></div>
+          <span class="inline-block px-3 py-1 rounded-full bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-semibold mb-4">
+            Pillar 02 • Target Career
+          </span>
+          <h3 class="font-display text-2xl font-bold text-ink mb-3">
+            Cybersecurity Specialist
+          </h3>
+          <p class="text-sm sm:text-base text-slateText leading-relaxed">
+            Pursuing a specialized career path as a <strong class="text-ink font-semibold">Cybersecurity Specialist</strong>, entering the industry through an entry-level <strong class="text-cyanLight font-medium">Security Operations Center (SOC) Analyst</strong> or IT Security Operations role and progressing toward defensive security architecture and risk management.
+          </p>
+        </div>
+      </div>
+
+      <!-- Middle Split: Current Competencies & Areas for Development -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+        <!-- Current Competencies -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-surface panel-border space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono uppercase tracking-wider text-cyanLight font-semibold">Pillar 03 • Current Competencies</span>
+            <span class="text-[11px] font-mono text-slateText">Foundation Bridge</span>
+          </div>
+          <h3 class="font-display text-xl font-bold text-ink">Connecting Accounting, Electronics &amp; BSIT</h3>
+          <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+            My professional foundation combines <strong class="text-ink">9+ years of accounting, legal liaison, and administrative experience</strong> (accurate documentation, financial record management, safeguarding confidential client/employee data, and award-winning QA compliance) with a vocational <strong class="text-ink">Electronics Technology</strong> hardware background and active <strong class="text-ink">BSIT learning at PUP Open University</strong> (C programming, Cisco Packet Tracer networking, and Cisco's <em>Introduction to Cybersecurity</em>).
+          </p>
+        </div>
+
+        <!-- Areas for Development -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-surface panel-border space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono uppercase tracking-wider text-cyanAccent font-semibold">Pillar 04 • Areas for Development</span>
+            <span class="text-[11px] font-mono text-slateText">Technical Growth Focus</span>
+          </div>
+          <h3 class="font-display text-xl font-bold text-ink">Technical Skills Still Needed to Develop</h3>
+          <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+            To transition from entry-level IT literacy to full SOC operational readiness, I need hands-on mastery in <strong class="text-ink">SIEM log monitoring platforms</strong> (e.g., Splunk, Microsoft Sentinel), <strong class="text-ink">Linux command-line administration</strong>, packet capture analysis (Wireshark), <strong class="text-ink">vulnerability assessment tools</strong>, database security fundamentals, and structured <strong class="text-ink">incident response playbooks</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom 3-Column Row: Short-Term, Medium-Term & Long-Term Goals -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Short-Term Goals -->
+        <div class="p-6 rounded-2xl bg-surface panel-border space-y-3">
+          <span class="inline-block px-2.5 py-1 rounded-md bg-royal/20 text-cyanLight font-mono text-xs font-semibold">
+            Pillar 05 • Short-Term Goals
+          </span>
+          <h3 class="font-display text-lg font-bold text-ink">Complete BSIT &amp; Strengthen IT Foundations</h3>
+          <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+            Successfully complete my Bachelor of Science in Information Technology degree at PUP Open University while strengthening core competencies in networking, operating systems, databases, C programming, and introductory cybersecurity labs.
+          </p>
+        </div>
+
+        <!-- Medium-Term Goals -->
+        <div class="p-6 rounded-2xl bg-surface panel-border space-y-3">
+          <span class="inline-block px-2.5 py-1 rounded-md bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-semibold">
+            Pillar 06 • Medium-Term Goals
+          </span>
+          <h3 class="font-display text-lg font-bold text-ink">Enter the IT Industry &amp; Gain Security Experience</h3>
+          <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+            Enter the IT industry and gain practical, hands-on experience in an entry-level technical or cybersecurity position (such as Tier 1 SOC Analyst or IT/Network Support), backed by foundational industry certifications.
+          </p>
+        </div>
+
+        <!-- Long-Term Goals -->
+        <div class="p-6 rounded-2xl bg-surface panel-border space-y-3">
+          <span class="inline-block px-2.5 py-1 rounded-md bg-royal/20 text-cyanLight font-mono text-xs font-semibold">
+            Pillar 07 • Long-Term Goals
+          </span>
+          <h3 class="font-display text-lg font-bold text-ink">Senior Information Security Professional</h3>
+          <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+            Become an experienced <strong class="text-ink">Cybersecurity Specialist or Senior Information Security Professional</strong> leading threat detection, incident response, network defense, and organizational information security governance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 4: ROADMAP & CHRONOLOGICAL CAREER TIMELINE (#roadmap)         -->
+  <!-- ===================================================================== -->
+  <section id="roadmap" class="py-20 sm:py-24 bg-[#171114] reveal">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+      <!-- PART A: CHRONOLOGICAL CAREER TIMELINE (5 STAGES) -->
+      <div>
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-cyanAccent font-semibold">04A // Chronological Career Progression</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink mt-1">CHRONOLOGICAL CAREER TIMELINE</h2>
+          </div>
+          <p class="text-sm text-slateText max-w-md">
+            Step-by-step progression connecting each career stage with concrete milestones, skills, activities, and measurable success indicators.
+          </p>
+        </div>
+
+        <!-- Vertical Timeline Container -->
+        <div class="relative pl-6 sm:pl-10 border-l-2 border-royal/45 space-y-8">
+          <!-- Stage 1: CURRENT: BSIT STUDENT -->
+          <div class="relative p-6 sm:p-7 rounded-2xl bg-surface panel-border">
+            <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-cyanAccent ring-4 ring-canvas"></span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">
+                STAGE 01 • CURRENT: BSIT STUDENT
+              </span>
+              <span class="text-xs font-mono text-slateText">PUP Open University (2022–2026)</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-ink">Balancing Administrative/Accounting Work with BSIT Foundations</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4 pt-4 border-t border-cyanLight/20 text-xs">
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Milestones &amp; Skills</p>
+                <p class="text-slateText leading-relaxed">Active BSIT coursework; Cisco <em>Introduction to Cybersecurity</em> certified (Nov 2026); C programming &amp; Cisco Packet Tracer labs; 9+ yrs record-keeping precision.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanAccent font-semibold uppercase mb-1">Key Activities</p>
+                <p class="text-slateText leading-relaxed">Completing university modules, practicing IP/DHCP topologies, encoding/auditing confidential tax &amp; financial records, and preparing SOC Analyst applications.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Success Indicators</p>
+                <p class="text-slateText leading-relaxed">Good academic standing across all BSIT subjects, verified Cisco NetAcad completion certificate, and zero compliance discrepancies at work.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 2: SHORT-TERM: Before Graduation -->
+          <div class="relative p-6 sm:p-7 rounded-2xl bg-surface panel-border">
+            <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-royal ring-4 ring-canvas"></span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-royal/20 text-cyanLight font-mono text-xs font-bold">
+                STAGE 02 • SHORT-TERM: Before Graduation
+              </span>
+              <span class="text-xs font-mono text-slateText">Final Academic Term – 2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-ink">Degree Completion, Practical Security Labs &amp; Career Transition</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4 pt-4 border-t border-cyanLight/20 text-xs">
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Milestones &amp; Skills</p>
+                <p class="text-slateText leading-relaxed">BSIT capstone/degree completion; foundational Linux CLI, Windows event logs, and packet analysis familiarity.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanAccent font-semibold uppercase mb-1">Key Activities</p>
+                <p class="text-slateText leading-relaxed">Completing final PUP requirements, building documented home security labs, and interviewing for entry-level SOC Analyst / IT Support roles.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Success Indicators</p>
+                <p class="text-slateText leading-relaxed">Official BSIT degree conferral from PUP Open University and securing an entry-level IT or SOC Analyst job offer.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 3: MEDIUM-TERM: 1–3 Years After Graduation -->
+          <div class="relative p-6 sm:p-7 rounded-2xl bg-surface panel-border">
+            <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-cyanAccent ring-4 ring-canvas"></span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">
+                STAGE 03 • MEDIUM-TERM: 1–3 Years After Graduation
+              </span>
+              <span class="text-xs font-mono text-slateText">2027 – 2029</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-ink">Entry-Level Security Operations (Tier 1 → Tier 2 SOC Analyst)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4 pt-4 border-t border-cyanLight/20 text-xs">
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Milestones &amp; Skills</p>
+                <p class="text-slateText leading-relaxed">SIEM alert triage, phishing investigation, log correlation, endpoint monitoring, and incident ticket documentation.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanAccent font-semibold uppercase mb-1">Key Activities</p>
+                <p class="text-slateText leading-relaxed">Monitoring live enterprise security alerts, escalating confirmed incidents, and earning <strong class="text-ink">CompTIA Security+</strong> and <strong class="text-ink">Cisco CyberOps Associate</strong>.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Success Indicators</p>
+                <p class="text-slateText leading-relaxed">Passing Security+ &amp; CyberOps exams, meeting Tier 1 alert triage SLAs with high documentation quality, and promotion to Tier 2 SOC Analyst.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 4: PROFESSIONAL GROWTH: 3–5 Years After Graduation -->
+          <div class="relative p-6 sm:p-7 rounded-2xl bg-surface panel-border">
+            <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-royal ring-4 ring-canvas"></span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-royal/20 text-cyanLight font-mono text-xs font-bold">
+                STAGE 04 • PROFESSIONAL GROWTH: 3–5 Years After Graduation
+              </span>
+              <span class="text-xs font-mono text-slateText">2029 – 2031</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-ink">Cybersecurity Specialist — Threat Detection, Vulnerability &amp; Incident Response</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4 pt-4 border-t border-cyanLight/20 text-xs">
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Milestones &amp; Skills</p>
+                <p class="text-slateText leading-relaxed">Proactive threat hunting, vulnerability assessment, network security hardening, and full-lifecycle incident response.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanAccent font-semibold uppercase mb-1">Key Activities</p>
+                <p class="text-slateText leading-relaxed">Conducting vulnerability scans and remediation tracking, tuning SIEM detection rules, and pursuing <strong class="text-ink">CompTIA CySA+</strong> or <strong class="text-ink">Blue Team Level 1 (BTL1)</strong>.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Success Indicators</p>
+                <p class="text-slateText leading-relaxed">Attaining CySA+/BTL1 certification, reducing recurring false positives, and leading post-incident root-cause reviews.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 5: LONG-TERM: 5–10 Years After Graduation -->
+          <div class="relative p-6 sm:p-7 rounded-2xl bg-surface panel-border">
+            <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-cyanAccent ring-4 ring-canvas"></span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">
+                STAGE 05 • LONG-TERM: 5–10 Years After Graduation
+              </span>
+              <span class="text-xs font-mono text-slateText">2031 – 2036</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-ink">Senior Cybersecurity Specialist / Information Security Lead</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4 pt-4 border-t border-cyanLight/20 text-xs">
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Milestones &amp; Skills</p>
+                <p class="text-slateText leading-relaxed">Enterprise security operations leadership, risk management, regulatory compliance alignment, and junior analyst mentorship.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanAccent font-semibold uppercase mb-1">Key Activities</p>
+                <p class="text-slateText leading-relaxed">Architecting defensive security workflows, overseeing security audits (ISO 27001 / NIST CSF), and pursuing <strong class="text-ink">CISSP</strong> or <strong class="text-ink">CISM</strong>.</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-canvas/85">
+                <p class="font-mono text-cyanLight font-semibold uppercase mb-1">Success Indicators</p>
+                <p class="text-slateText leading-relaxed">Promotion to Senior Cybersecurity Specialist / Security Operations Lead, successful external security audits, and measurable organizational risk reduction.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PART B: INTERACTIVE NINE-PART CAREER ROADMAP MATRIX -->
+      <div id="roadmap-matrix" class="pt-6 border-t border-cyanLight/20">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-6">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-cyanAccent font-semibold">04B // Complete Nine-Component Specification</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink mt-1">NINE-PART CAREER ROADMAP MATRIX</h2>
+            <p class="text-sm text-slateText mt-2 max-w-2xl">
+              Use the interactive navigation buttons below to filter across all nine required academic career roadmap components.
+            </p>
+          </div>
+
+          <button onclick="exportRubricView()" class="no-print self-start lg:self-end px-5 py-3 rounded-xl bg-cyanAccent hover:bg-amber-400 text-canvas font-bold text-xs sm:text-sm shadow-lg shadow-cyanAccent/20 transition-all hover:-translate-y-0.5 flex items-center gap-2 shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span>Print / Export Rubric View</span>
+          </button>
+        </div>
+
+        <!-- Required Interactive Roadmap Filter Buttons + Search -->
+        <div class="no-print mb-6 p-4 rounded-2xl bg-surface panel-border flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Nine-Part Roadmap Filters">
+            <button type="button" onclick="filterRoadmapMatrix('all')" data-rm-btn="all" aria-pressed="true" class="rm-btn px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-royal text-ink shadow-md shadow-royal/25 transition-all">
+              All Roadmap Pillars
+            </button>
+            <button type="button" onclick="filterRoadmapMatrix('gaps')" data-rm-btn="gaps" aria-pressed="false" class="rm-btn px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-canvas text-slateText hover:text-ink border border-cyanLight/25 transition-all">
+              Current Competencies &amp; Gaps
+            </button>
+            <button type="button" onclick="filterRoadmapMatrix('goals')" data-rm-btn="goals" aria-pressed="false" class="rm-btn px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-canvas text-slateText hover:text-ink border border-cyanLight/25 transition-all">
+              Short / Medium / Long-Term Goals
+            </button>
+            <button type="button" onclick="filterRoadmapMatrix('kpis')" data-rm-btn="kpis" aria-pressed="false" class="rm-btn px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-canvas text-slateText hover:text-ink border border-cyanLight/25 transition-all">
+              Action Plans &amp; Success KPIs
+            </button>
+          </div>
+
+          <div class="relative lg:w-64">
+            <input
+              type="text"
+              id="roadmap-search"
+              oninput="searchRoadmapMatrix()"
+              placeholder="Search roadmap keywords..."
+              class="w-full pl-9 pr-3 py-2 rounded-xl bg-canvas border border-cyanLight/25 text-xs text-ink placeholder-slateText focus:outline-none focus:border-cyanAccent"
+            />
+            <svg class="w-4 h-4 text-slateText absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- 9-Part Matrix Cards Grid -->
+        <div id="roadmap-matrix-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- 01 Career Vision -->
+          <div data-rm-group="gaps" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">01</span>
+                <span class="text-[11px] font-mono text-cyanAccent uppercase">Aspired IT Identity</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Career Vision</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                Become a competent <strong class="text-ink">Cybersecurity Specialist</strong> who protects organizational information, computer systems, and networks through disciplined vigilance, ethical stewardship, and continuous technical growth.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanLight">
+              Alignment: Defensive Information Security
+            </div>
+          </div>
+
+          <!-- 02 Target Career -->
+          <div data-rm-group="gaps" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">02</span>
+                <span class="text-[11px] font-mono text-cyanAccent uppercase">Specialization</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Target Career</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                <strong class="text-ink">Cybersecurity Specialist</strong>—launching via an entry-level <strong class="text-cyanLight">Security Operations Center (SOC) Analyst</strong> role focused on security monitoring, alert triage, incident documentation, and network protection.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanLight">
+              Entry Target: Tier 1 SOC Analyst
+            </div>
+          </div>
+
+          <!-- 03 Current Competencies -->
+          <div data-rm-group="gaps" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">03</span>
+                <span class="text-[11px] font-mono text-cyanLight uppercase">Verified Baseline</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Current Competencies</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                9+ years of accounting/admin work (documentation, financial record management, accuracy, confidentiality, time management); Electronics Technology vocational training; BSIT learning in C programming, Cisco Packet Tracer (IP, DHCP, ping), and Cisco's <em>Introduction to Cybersecurity</em>.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanLight">
+              Status: Verified via CV &amp; NetAcad
+            </div>
+          </div>
+
+          <!-- 04 Areas for Development -->
+          <div data-rm-group="gaps" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">04</span>
+                <span class="text-[11px] font-mono text-cyanAccent uppercase">Skill Gaps to Bridge</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Areas for Development</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                Hands-on SIEM security monitoring (Splunk/Microsoft Sentinel), threat detection analysis, vulnerability assessment tools, Linux/Windows server security administration, database security, and structured incident response workflows.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanAccent">
+              Focus: Practical Blue-Team Tooling
+            </div>
+          </div>
+
+          <!-- 05 Short-Term Goals -->
+          <div data-rm-group="goals" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">05</span>
+                <span class="text-[11px] font-mono text-cyanLight uppercase">Before Graduation (2026)</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Short-Term Goals</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                Complete my BSIT degree at PUP Open University; strengthen core IT foundations in networking, operating systems, databases, and C programming; document practical security labs; and apply for entry-level SOC Analyst / IT roles.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanLight">
+              Horizon: Present – Graduation 2026
+            </div>
+          </div>
+
+          <!-- 06 Medium-Term Goals -->
+          <div data-rm-group="goals" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">06</span>
+                <span class="text-[11px] font-mono text-cyanLight uppercase">1–3 Years Post-Grad</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Medium-Term Goals</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                Enter the IT industry in an entry-level cybersecurity or technical support role (Tier 1 SOC Analyst), master real-time alert triage and incident escalation, earn <strong class="text-ink">CompTIA Security+</strong> and <strong class="text-ink">Cisco CyberOps Associate</strong>, and advance to Tier 2 analyst responsibilities.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanLight">
+              Horizon: 2027 – 2029
+            </div>
+          </div>
+
+          <!-- 07 Long-Term Goals -->
+          <div data-rm-group="goals" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">07</span>
+                <span class="text-[11px] font-mono text-cyanLight uppercase">5–10 Years Post-Grad</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Long-Term Goals</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                Become an experienced <strong class="text-ink">Cybersecurity Specialist or Senior Information Security Professional</strong> overseeing threat detection, incident response, vulnerability management, and enterprise security compliance programs.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanLight">
+              Horizon: 2031 – 2036
+            </div>
+          </div>
+
+          <!-- 08 Action Plans -->
+          <div data-rm-group="kpis" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">08</span>
+                <span class="text-[11px] font-mono text-cyanAccent uppercase">Execution Steps</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Action Plans</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                (1) Complete all PUP Open University BSIT requirements; (2) Practice weekly Linux, Wireshark, and SIEM log-analysis labs; (3) Follow structured study plans for CompTIA Security+, CyberOps Associate, and CySA+/BTL1; (4) Leverage accounting/QA documentation strengths in SOC interviews.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanAccent">
+              Cadence: Weekly Labs &amp; Certification Milestones
+            </div>
+          </div>
+
+          <!-- 09 Success Indicators -->
+          <div data-rm-group="kpis" class="rm-item p-6 rounded-2xl bg-surface panel-border flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanAccent font-mono text-xs font-bold">09</span>
+                <span class="text-[11px] font-mono text-cyanLight uppercase">Measurable KPIs</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink">Success Indicators</h3>
+              <p class="text-xs sm:text-sm text-slateText mt-2 leading-relaxed">
+                (1) BSIT graduation from PUP in 2026; (2) Entry-level SOC Analyst / IT Security offer; (3) Passing scores on Security+ and CyberOps Associate; (4) High accuracy and SLA adherence in incident triage reports; (5) Promotion to Senior Cybersecurity Specialist within 5–10 years.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-cyanLight/20 text-[11px] font-mono text-cyanLight">
+              Verification: Degrees, Certs &amp; Role Promotions
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (GitHub Pages Ready) -->
+  <footer class="py-12 bg-canvas border-t border-cyanLight/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slateText">
+      <div>
+        <span class="text-ink font-semibold">LESTER T. INOCENTES</span> • IT Digital Portfolio &amp; Career Roadmap (BSIT — PUP Open University)
+      </div>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="#portfolio" class="hover:text-cyanLight transition-colors">Digital Portfolio</a>
+        <a href="#skills-projects" class="hover:text-cyanLight transition-colors">Skills &amp; Projects</a>
+        <a href="#career-envision" class="hover:text-cyanLight transition-colors">Career Envision</a>
+        <a href="#roadmap" class="hover:text-cyanLight transition-colors">Roadmap ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT / CERTIFICATION INSPECTION MODAL -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="relative w-full max-w-xl rounded-3xl bg-surface panel-border shadow-2xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="pmodal-badge" class="px-2.5 py-1 rounded-lg bg-cyanAccent/15 text-cyanLight font-mono text-xs font-semibold">Verified Record</span>
+          <h3 id="pmodal-title" class="font-display text-xl sm:text-2xl font-bold text-ink mt-2">Project Details</h3>
+        </div>
+        <button onclick="closeProjectModal()" aria-label="Close Modal" class="p-2 rounded-xl bg-canvas panel-border text-slateText hover:text-ink">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p id="pmodal-summary" class="text-sm text-slateText leading-relaxed"></p>
+
+      <div class="p-4 rounded-2xl bg-canvas border border-cyanLight/20 space-y-2.5">
+        <p class="text-xs font-mono uppercase tracking-wider text-cyanAccent font-semibold">Verified Scope &amp; Competencies</p>
+        <ul id="pmodal-list" class="text-xs text-ink/90 space-y-2 leading-relaxed"></ul>
+      </div>
+
+      <div class="flex justify-end">
+        <button onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl bg-royal hover:bg-royalHover text-ink text-xs font-semibold transition-colors">
+          Close Window
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT & CREDENTIALS MODAL -->
+  <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg rounded-3xl bg-surface panel-border shadow-2xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="px-2.5 py-1 rounded-lg bg-royal/20 text-cyanLight font-mono text-xs font-semibold">Direct Credentials</span>
+          <h3 class="font-display text-2xl font-bold text-ink mt-2">Lester Tupan Inocentes</h3>
+          <p class="text-xs text-slateText mt-0.5">Mandaluyong City, Metro Manila, Philippines</p>
+        </div>
+        <button onclick="closeContactModal()" aria-label="Close Modal" class="p-2 rounded-xl bg-canvas panel-border text-slateText hover:text-ink">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="space-y-3 text-xs font-mono">
+        <div class="p-3.5 rounded-xl bg-canvas border border-cyanLight/20 flex items-center justify-between gap-2">
+          <div>
+            <p class="text-slateText text-[11px]">Email Address</p>
+            <p class="text-ink font-semibold mt-0.5">lesterinocentes27@gmail.com</p>
+          </div>
+          <button onclick="copyText('lesterinocentes27@gmail.com', 'Email')" class="px-3 py-1.5 rounded-lg bg-royal/20 hover:bg-royal text-cyanLight hover:text-ink transition-colors">
+            Copy
+          </button>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-canvas border border-cyanLight/20 flex items-center justify-between gap-2">
+          <div>
+            <p class="text-slateText text-[11px]">Mobile Number</p>
+            <p class="text-ink font-semibold mt-0.5">0961 405 0904</p>
+          </div>
+          <button onclick="copyText('0961 405 0904', 'Phone Number')" class="px-3 py-1.5 rounded-lg bg-royal/20 hover:bg-royal text-cyanLight hover:text-ink transition-colors">
+            Copy
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 pt-1">
+          <a href="https://www.linkedin.com/in/lester-inocentes-15a678248/" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-canvas hover:bg-surfaceHover border border-cyanLight/20 text-center text-cyanLight font-semibold transition-colors">
+            LinkedIn Profile ↗
+          </a>
+          <a href="https://github.com/lesterinocentes27-byte" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-canvas hover:bg-surfaceHover border border-cyanLight/20 text-center text-cyanLight font-semibold transition-colors">
+            GitHub Profile ↗
+          </a>
+        </div>
+      </div>
+
+      <p class="text-[11px] font-mono text-slateText text-center">
+        Character &amp; professional references available upon request.
+      </p>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE JAVASCRIPT -->
+  <script>
+    // Smooth Section Navigation accounting for sticky header height
+    window.smoothNavigate = function smoothNavigate(event, selector, shouldCloseMobile = false) {
+      const target = document.querySelector(selector);
+      if (target) {
+        if (event && typeof event.preventDefault === 'function') {
+          event.preventDefault();
+        }
+        const headerOffset = 76;
+        const elementPosition = target.getBoundingClientRect().top + window.pageYOffset;
+        const offsetPosition = Math.max(0, elementPosition - headerOffset);
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        });
+        if (history && history.replaceState) {
+          history.replaceState(null, '', selector);
+        }
+      }
+      if (shouldCloseMobile) {
+        closeMobileMenu();
+      }
+    };
+
+    // Mobile Menu Controls
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+    }
+
+    // Clipboard Copy Helper (Uses execCommand for broad iFrame / GitHub Pages support)
+    function copyText(text, label) {
+      const temp = document.createElement('input');
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} Copied`, `${text} copied to clipboard.`);
+      } catch (e) {
+        showToast(label, text);
+      }
+      document.body.removeChild(temp);
+    }
+
+    // Non-blocking Toast Banner
+    let toastTimeout;
+    function showToast(title, message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-title').textContent = title;
+      document.getElementById('toast-message').textContent = message;
+
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2800);
+    }
+
+    // Competency Matrix Tier Filter
+    function filterCompetencies(tier) {
+      const cards = document.querySelectorAll('.comp-card');
+      const buttons = document.querySelectorAll('.comp-btn');
+
+      buttons.forEach(btn => {
+        if (btn.dataset.compBtn === tier) {
+          btn.classList.remove('bg-surface', 'text-slateText', 'panel-border');
+          btn.classList.add('bg-royal', 'text-ink', 'shadow-md', 'shadow-royal/25');
+        } else {
+          btn.classList.add('bg-surface', 'text-slateText', 'panel-border');
+          btn.classList.remove('bg-royal', 'text-ink', 'shadow-md', 'shadow-royal/25');
+        }
+      });
+
+      cards.forEach(card => {
+        if (tier === 'all' || card.dataset.compTier === tier) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Nine-Part Roadmap Matrix Interactive Navigation Buttons & Search
+    let activeRoadmapGroup = 'all';
+
+    function filterRoadmapMatrix(group) {
+      activeRoadmapGroup = group;
+      document.querySelectorAll('.rm-btn').forEach(btn => {
+        const isSelected = btn.dataset.rmBtn === group;
+        btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+        if (isSelected) {
+          btn.classList.remove('bg-canvas', 'text-slateText', 'border', 'border-cyanLight/25');
+          btn.classList.add('bg-royal', 'text-ink', 'shadow-md', 'shadow-royal/25');
+        } else {
+          btn.classList.add('bg-canvas', 'text-slateText', 'border', 'border-cyanLight/25');
+          btn.classList.remove('bg-royal', 'text-ink', 'shadow-md', 'shadow-royal/25');
+        }
+      });
+      searchRoadmapMatrix();
+    }
+
+    function searchRoadmapMatrix() {
+      const q = document.getElementById('roadmap-search').value.toLowerCase().trim();
+      let visibleCount = 0;
+      document.querySelectorAll('.rm-item').forEach(item => {
+        const matchGroup = activeRoadmapGroup === 'all' || item.dataset.rmGroup === activeRoadmapGroup;
+        const matchText = !q || item.textContent.toLowerCase().includes(q);
+        if (matchGroup && matchText) {
+          item.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+
+      const grid = document.getElementById('roadmap-matrix-grid');
+      let emptyState = document.getElementById('roadmap-empty-state');
+      if (visibleCount === 0) {
+        if (!emptyState) {
+          emptyState = document.createElement('div');
+          emptyState.id = 'roadmap-empty-state';
+          emptyState.className = 'col-span-full p-8 rounded-2xl bg-surface panel-border text-center space-y-2';
+          emptyState.innerHTML = `
+            <p class="font-display text-base font-bold text-ink">No matching roadmap components found</p>
+            <p class="text-xs font-mono text-slateText">Try clearing your keyword filter or selecting "All Roadmap Pillars".</p>
+          `;
+          grid.appendChild(emptyState);
+        }
+      } else if (emptyState) {
+        emptyState.remove();
+      }
+    }
+
+    // Print / Export Rubric View
+    function exportRubricView() {
+      filterRoadmapMatrix('all');
+      document.getElementById('roadmap-search').value = '';
+      searchRoadmapMatrix();
+      showToast('Rubric Print View Ready', 'Opening browser print / PDF export dialog...');
+      setTimeout(() => {
+        window.print();
+      }, 350);
+    }
+
+    // Verified Project & Certification Data (Strictly from CV & Application Letter)
+    const projectDetails = {
+      'cisco-cyber': {
+        badge: 'Cisco Networking Academy • Completed Nov 4, 2026',
+        title: 'Introduction to Cybersecurity Certification',
+        summary: 'Successfully completed Cisco Networking Academy’s Introduction to Cybersecurity program as part of my technical preparation for defensive IT security operations.',
+        items: [
+          'Core security concepts: Confidentiality, Integrity, and Availability (CIA triad).',
+          'Common cyber threats, social engineering vectors, and malware behavior.',
+          'Organizational security best practices, access controls, and data protection principles.',
+          'Verification Source: Lester T. Inocentes Curriculum Vitae (Certifications & Academic Projects).'
+        ]
+      },
+      'packet-tracer': {
+        badge: 'Networking Practice • Cisco Packet Tracer',
+        title: 'Introductory Networking & Connectivity Labs',
+        summary: 'Completed introductory network configuration and connectivity verification exercises using Cisco Packet Tracer during BSIT coursework.',
+        items: [
+          'Configured basic IPv4 addressing across simulated end devices and network nodes.',
+          'Practiced Dynamic Host Configuration Protocol (DHCP) address allocation concepts.',
+          'Verified end-to-end network reachability and diagnosed link issues using ICMP ping testing.',
+          'Verification Source: Lester T. Inocentes Curriculum Vitae & SOC Analyst Application Letter.'
+        ]
+      },
+      'c-programming': {
+        badge: 'Programming Fundamentals • C Language',
+        title: 'Foundational C Programming Exercises',
+        summary: 'Practiced foundational algorithmic logic and structured programming concepts in C as part of BSIT academic exercises.',
+        items: [
+          'Implemented variables, data types, and standard console input/output operations.',
+          'Built structured programs using conditional branching (if/else) and iterative loops.',
+          'Applied arrays, number operations, and modular functions to solve beginner programming tasks.',
+          'Verification Source: Lester T. Inocentes Curriculum Vitae & SOC Analyst Application Letter.'
+        ]
+      },
+      'soc-application': {
+        badge: 'Career Target Alignment • Dec 13, 2026',
+        title: 'Security Operation Center (SOC) Analyst Candidacy',
+        summary: 'Formal application for the Security Operation Center (SOC) Analyst position at Bon Secours Mercy Health Global Business Services (Taguig City, Philippines).',
+        items: [
+          'Connects BSIT education at PUP with vocational Electronics Technology hardware grounding.',
+          'Transfers 9+ years of handling confidential accounting, tax, and legal records to data protection and incident logging.',
+          'Demonstrates proven quality assurance accuracy (Best QA & Top Performer awards) and readiness for continuous SOC training.',
+          'Verification Source: Application Letter addressed to Mr. John Jonel S. Matias (Dec 13, 2026).'
+        ]
+      }
+    };
+
+    function openProjectModal(key) {
+      const data = projectDetails[key];
+      if (!data) return;
+      document.getElementById('pmodal-badge').textContent = data.badge;
+      document.getElementById('pmodal-title').textContent = data.title;
+      document.getElementById('pmodal-summary').textContent = data.summary;
+      document.getElementById('pmodal-list').innerHTML = data.items
+        .map(item => `<li class="pl-3 border-l-2 border-cyanAccent/60">${item}</li>`)
+        .join('');
+
+      const modal = document.getElementById('project-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openContactModal() {
+      const modal = document.getElementById('contact-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeContactModal() {
+      const modal = document.getElementById('contact-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    ['project-modal', 'contact-modal'].forEach(id => {
+      document.getElementById(id).addEventListener('click', function (e) {
+        if (e.target === this) {
+          this.classList.add('hidden');
+          this.classList.remove('flex');
+        }
+      });
+    });
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
