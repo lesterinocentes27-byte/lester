@@ -281,16 +281,17 @@
 
                 <!-- Top Telemetry Pill -->
                 <span class="px-3 py-1 rounded-full bg-canvas/90 border border-cyanAccent/35 text-[11px] font-mono text-cyanAccent mb-5">
-                  ID // LTI-2026-CYBER
+              
                 </span>
 
-                <!-- Circular Profile Headshot with Fallback -->
-                <div class="relative w-32 h-32 rounded-full p-1 bg-gradient-to-tr from-royal via-cyanLight to-cyanAccent shadow-xl shadow-royal/25 mb-4">
-                  <div class="relative w-full h-full rounded-full overflow-hidden bg-canvas border border-cyanLight/25 flex items-center justify-center">
-                    <img
-                      src="profile.png"
-                      alt="Lester Tupan Inocentes smiling headshot"
-                      onerror="this.classList.add('hidden'); document.getElementById('profile-initials-fallback').classList.remove('hidden');"
+                <!-- Framed Full-Card Portrait HUD Emblem -->
+              <div class="relative rounded-2xl bg-[#120E10] border border-cyanLight/25 overflow-hidden flex flex-col justify-between text-center min-h-[430px]">
+                <!-- Full-Card Edge-to-Edge Profile Image Background -->
+                <img
+                  src="profile.png"
+                  alt="Lester Tupan Inocentes smiling headshot"
+                  onerror="this.classList.add('hidden'); document.getElementById('profile-initials-fallback').classList.remove('hidden');"
+                  class="absolute inset-0 w-full h-full object-cover object-top"
                     />
                     <div id="profile-initials-fallback" class="hidden flex-col items-center justify-center text-center">
                       <span class="font-display text-3xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-ink to-cyanLight">
